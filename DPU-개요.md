@@ -39,7 +39,7 @@ DPU(Data Processing Unit)는 CPU·GPU와 구분되는 세 번째 축의 프로�
 | 장점 | CPU가 I/O 잡무에서 벗어나 연산에 집중 가능 / 네트워크·데이터 처리 속도 향상 / 보안 처리를 분리된 하드웨어에서 수행해 안전성 ↑ |
 | 단점 | 레거시 워크로드가 DPU를 거치는 구조를 지원하지 않으면 오히려 추가 홉(hop)으로 인해 지연 발생 가능 / 새로운 프로그래밍 모델 학습 필요 |
 
-## 관련 자료
+## 관련 페이지
 - 내부 구조와 "CPU 바이패스" 원리 → [DPU Architecture](DPU-Architecture)
 - 실제 제품/벤더 정리 → [DPU Ecosystem](DPU-Ecosystem)
 - 보안 분야 활용(Zero Trust 등) → [DPU Security](DPU-Security)
