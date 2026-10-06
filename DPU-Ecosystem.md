@@ -29,6 +29,3 @@
 ## 관련 페이지
 - 아키텍처 원리 → [DPU Architecture](DPU-Architecture)
 - Kubernetes 연계 → [DPU + Kubernetes](DPU-Kubernetes)
-
-## 참고 자료
-- 각 벤더 공식 제품 페이지 (NVIDIA, AMD, Marvell, Intel 등)
