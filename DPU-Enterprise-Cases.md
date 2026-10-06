@@ -7,18 +7,10 @@ DPU 기반 보안·네트워킹이 실제 상용 제품에 통합된 사례 정�
 VMware **vSphere Distributed Services Engine**을 통해 NSX의 네트워킹·보안 서비스를 BlueField-2 DPU로 오프로드하는 구조 공식 지원
 
 **기존 구조**
-Server
-├─ Application (CPU)
-└─ NSX Firewall (CPU가 직접 처리)
+<img width="480" height="130" alt="image" src="https://github.com/user-attachments/assets/32c2336b-5247-4b01-a8aa-48d5bbf5ecbb" />
 
 **DPU 적용 후 구조**
-Server
-└─ Application (CPU)
-│
-▼
-BlueField DPU
-├─ NSX Networking
-└─ Distributed Firewall
+<img width="510" height="270" alt="image" src="https://github.com/user-attachments/assets/c515e9a5-a442-45d9-b3c1-1b7d399f6d02" />
 
 
 핵심은 **Distributed Firewall** — VMware·NVIDIA 공동 테스트에서, 수천 개 방화벽 규칙이 걸린 환경에서도 BlueField 오프로드로 높은 네트워크 처리 성능 유지 검증
